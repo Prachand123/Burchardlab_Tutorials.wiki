@@ -145,6 +145,7 @@ qqman plot without labeled snps
 
 BONUS: How I Choose Color Palettes
 paletton.com is my go-to resource for making color palettes.
+http://paletton.com/#uid=32n0u0kBGJAl2Myr5KwJ6ugJGnu
 For the above figures, I listed the hex codes for all 5 shades of the selected color in a vector:
 reds <- c("#FF817E", "#E9534F", "#D92B26", "#AE1612", "#870300")
 you can adjust color brightness, saturation, and contrast by shifting the dots in the middle of the color wheel or toggling the fine tune options
