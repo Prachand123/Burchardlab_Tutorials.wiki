@@ -2,7 +2,7 @@ GGplot2 Manhattan Plot Function
 pcgoddard edited this page on Mar 24, 2018 · 4 revisions
 R ggplot Function for Prettier Manhattan Plots
 by: Pagé Goddard
-
+https://github.com/pcgoddard/Burchardlab_Tutorials/wiki/GGplot2-Manhattan-Plot-Function#motivation
 March 22 2017
 
 Contents
